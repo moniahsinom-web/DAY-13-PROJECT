@@ -1,0 +1,56 @@
+[{
+  "_id": {
+    "$oid": "690cac21ca66732af3a1a44c"
+  },
+  "device_id": "sensor_A1",
+  "timestamp": "2025-11-06T08:00:00Z",
+  "temperature": 24.5,
+  "humidity": 60,
+  "pressure": 1012,
+  "location": {
+    "room": "Lab 1",
+    "floor": 2
+  }
+},
+{
+  "_id": {
+    "$oid": "690cac21ca66732af3a1a44d"
+  },
+  "device_id": "sensor_A1",
+  "timestamp": "2025-11-06T09:00:00Z",
+  "temperature": 26.1,
+  "humidity": 58,
+  "pressure": 1010,
+  "location": {
+    "room": "Lab 1",
+    "floor": 2
+  }
+},
+{
+  "_id": {
+    "$oid": "690cac21ca66732af3a1a44e"
+  },
+  "device_id": "sensor_B2",
+  "timestamp": "2025-11-06T08:00:00Z",
+  "temperature": 23.9,
+  "humidity": 65,
+  "pressure": 1013,
+  "location": {
+    "room": "Server Room",
+    "floor": 1
+  }
+},
+{
+  "_id": {
+    "$oid": "690cac21ca66732af3a1a44f"
+  },
+  "device_id": "sensor_B2",
+  "timestamp": "2025-11-06T09:00:00Z",
+  "temperature": 24.7,
+  "humidity": 63,
+  "pressure": 1011,
+  "location": {
+    "room": "Server Room",
+    "floor": 1
+  }
+}]

@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "690c3e2f40394493b221c4a3"
+  },
+  "name": "Wireless Mouse",
+  "category": "Electronics",
+  "price": 35,
+  "stock": 110
+},
+{
+  "_id": {
+    "$oid": "690c5090d41b134e72308b38"
+  },
+  "name": "Keyboard",
+  "category": "Electronics",
+  "price": 60,
+  "stock": 60
+},
+{
+  "_id": {
+    "$oid": "690c5090d41b134e72308b39"
+  },
+  "name": "Office Chair",
+  "category": "Furniture",
+  "price": 120,
+  "stock": 20
+}]

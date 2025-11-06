@@ -1,0 +1,94 @@
+[{
+  "_id": {
+    "$oid": "690ca15cca66732af3a1a43f"
+  },
+  "name": "Alice",
+  "age": 25,
+  "city": "New York",
+  "interests": [
+    "AI",
+    "Robotics",
+    "Music"
+  ],
+  "social": {
+    "twitter": "@aliceAI",
+    "linkedin": "linkedin.com/in/aliceAI"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690ca15cca66732af3a1a440"
+  },
+  "name": "Bob",
+  "age": 30,
+  "city": "London",
+  "interests": [
+    "Travel",
+    "Photography"
+  ],
+  "social": {
+    "instagram": "@bobPhotos"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690ca15cca66732af3a1a441"
+  },
+  "name": "Carol",
+  "age": 22,
+  "city": "Paris",
+  "interests": [
+    "Cooking",
+    "Fitness",
+    "Reading"
+  ],
+  "social": {
+    "twitter": "@carolFit",
+    "youtube": "youtube.com/carolFit"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690ca15cca66732af3a1a442"
+  },
+  "name": "David",
+  "age": 27,
+  "city": "New York",
+  "interests": [
+    "Gaming",
+    "Music"
+  ],
+  "social": {},
+  "createdAt": {
+    "$date": "2025-11-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690ca15cca66732af3a1a443"
+  },
+  "name": "Eve",
+  "age": 35,
+  "city": "London",
+  "interests": [
+    "Tech",
+    "Travel",
+    "Music"
+  ],
+  "social": {
+    "linkedin": "linkedin.com/in/eve",
+    "twitter": "@eveTech"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T00:00:00.000Z"
+  }
+}]
